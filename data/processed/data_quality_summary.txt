@@ -1,0 +1,31 @@
+
+MF ANALYTICS PLATFORM - DATA QUALITY SUMMARY
+
+FUND MASTER
+-----------
+Total rows: 40
+Total columns: 15
+Unique AMFI codes: 40
+
+NAV HISTORY
+-----------
+Total rows: 46000
+Total columns: 3
+Unique AMFI codes: 40
+
+AMFI CODE VALIDATION
+--------------------
+Matched codes: 40
+Missing codes: 0
+Extra NAV codes: 0
+
+NAV DATA QUALITY
+----------------
+Duplicate rows: 0
+Missing NAV values: 0
+Non-positive NAV values: 0
+Invalid dates: 0
+
+VALIDATION STATUS
+-----------------
+PASS: All Fund Master codes exist in NAV History.

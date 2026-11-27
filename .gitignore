@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.DS_Store
+data/raw/118632_Nippon_Large_Cap_nav.csv
+data/raw/119018_HDFC_Top_100_Direct_nav.csv
+data/raw/119092_Axis_Bluechip_nav.csv
+data/raw/119551_SBI_Bluechip_nav.csv
+data/raw/120503_ICICI_Bluechip_nav.csv
+data/raw/120841_Kotak_Bluechip_nav.csv
+data/raw/125497_HDFC_Top_100_Direct_nav.csv

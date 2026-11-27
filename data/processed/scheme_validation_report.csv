@@ -1,0 +1,7 @@
+expected_name,scheme_code,actual_scheme_code,actual_name,fund_house,records,validation_status
+HDFC_Large_Cap_Direct,119018,119018,HDFC Large Cap Fund - Direct Plan - Growth Option,HDFC Mutual Fund,3421,MATCH
+SBI_Large_Cap_Direct,119598,119598,SBI Large Cap Fund - Direct Plan - Growth,SBI Mutual Fund,3430,MATCH
+ICICI_Prudential_Large_Cap_Direct,120586,120586,ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund) - Direct Plan - Growth,ICICI Prudential Mutual Fund,3420,MATCH
+Nippon_Large_Cap_Direct,118632,118632,Nippon India Large Cap Fund - Direct Plan - Growth Option,Nippon India Mutual Fund,3420,MATCH
+Axis_Large_Cap_Direct,120465,120465,Axis Large Cap Fund - Direct Plan - Growth Option,Axis Mutual Fund,3429,MATCH
+Kotak_Large_Cap_Direct,120152,120152,Kotak Large Cap Fund - Direct Plan - Growth,Kotak Mahindra Mutual Fund,3419,MATCH
