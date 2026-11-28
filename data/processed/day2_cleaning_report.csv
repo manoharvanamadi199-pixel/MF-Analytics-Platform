@@ -1,0 +1,11 @@
+dataset,source_file,source_rows,cleaned_rows,removed_rows,notes
+fund_master_cleaned.csv,1788499983024-b042c300-01_fund_master.csv,40,40,0,"Parsed launch date, normalized text and removed duplicate AMFI codes"
+nav_history_cleaned.csv,1788499983331-4389156d-02_nav_history.csv,46000,46000,0,"Parsed dates, validated positive NAV, sorted and removed duplicate scheme/date records; no holiday rows manufactured"
+aum_by_fund_house_cleaned.csv,1788499984134-b0cbf625-03_aum_by_fund_house.csv,90,90,0,"Parsed dates, validated numeric columns and removed duplicate fund-house/date keys"
+monthly_sip_cleaned.csv,1788499984405-d702a6c6-04_monthly_sip_inflows.csv,48,48,0,"Normalized month, validated numeric values and preserved legitimate missing YoY values"
+category_inflows_cleaned.csv,1788499984721-4b860901-05_category_inflows.csv,144,144,0,"Normalized month, validated inflows and removed duplicate month/category keys"
+industry_folio_count_cleaned.csv,1788499985036-da4a0c4a-06_industry_folio_count.csv,21,21,0,"Normalized month, validated folio metrics and removed duplicate months"
+scheme_performance_cleaned.csv,1788499985420-bb134abf-07_scheme_performance.csv,40,40,0,Numeric validation and anomaly flags added; flagged records: 0
+investor_transactions_cleaned.csv,1788499980509-304c1255-08_investor_transactions.csv,32778,32778,0,Standardized transaction types and KYC labels; validated dates and positive amounts
+portfolio_holdings_cleaned.csv,1788499982117-e3d6ab98-09_portfolio_holdings (1).csv,322,322,0,"Parsed portfolio dates, validated numeric values and removed duplicate holding keys"
+benchmark_indices_cleaned.csv,1788499982615-f9647ab2-10_benchmark_indices.csv,8050,8050,0,"Parsed dates, validated positive closing values and removed duplicate index/date records"
